@@ -1,0 +1,21 @@
+\documentclass{mmebernatchez}
+\lecon{2.6}\titrelecon{Les combinaisons de transformations}\typedoc{Notes de cours}\credit{Mme Delarosbil}
+\begin{document}
+
+
+\begin{aretenir}
+Dans $y=a(x-h)^2+k$ :
+\begin{center}\renewcommand{\arraystretch}{1.3}\begin{tabular}{|c|l|}\hline\rowcolor{papier}Paramètre & Effet sur $y=x^2$\\\hline
+$a$ & élongation verticale de facteur $|a|$ ; réflexion par rapport à l'axe des $x$ si $a<0$\\\hline
+$h$ & translation horizontale de $h$ unités\\\hline $k$ & translation verticale de $k$ unités\\\hline\end{tabular}\end{center}
+On applique d'abord l'élongation et la réflexion, puis les translations. Le sommet est $(h,k)$ ; on trace ensuite avec la méthode du pas ($1a$, $3a$, $5a$).
+\end{aretenir}
+\begin{exemple}[Tracer]
+Trace $y=2(x-3)^2-4$ et $y=-\frac12(x+2)^2+5$.
+\grilledix[]{\addplot[reponse,line width=1.2pt,domain=0.4:5.6,samples=100]{2*(x-3)^2-4};\pt{3,-4}\addplot[reponse!60!black,line width=1.2pt,domain=-9:5,samples=100]{-0.5*(x+2)^2+5};\pt{-2,5}}\rep{40pt}{a) sommet $(3,-4)$ ; agrandissement 2 ; points $(4,-2)$, $(5,4)$, $(2,-2)$, $(1,4)$\par b) sommet $(-2,5)$ ; rétrécissement $\frac12$ et réflexion ; points $(0,3)$, $(2,-3)$, $(-4,3)$}
+\end{exemple}
+\begin{exemple}[Trouver l'équation]
+Une parabole a son sommet en $(1,-8)$ et passe par $(3,0)$. Écris son équation.
+\rep{25pt}{$0=a(3-1)^2-8$ ; $4a=8$ ; $a=2$ : \ $y=2(x-1)^2-8$}
+\end{exemple}
+\end{document}

@@ -1,0 +1,26 @@
+\documentclass{mmebernatchez}
+\lecon{2.7}\titrelecon{Les fonctions réciproques}\typedoc{Notes de cours}\credit{Mme Delarosbil}
+\begin{document}
+
+
+\begin{aretenir}
+La \textbf{réciproque} d'une fonction $f$, notée $f^{-1}$, « défait » ce que fait $f$ : on échange les rôles de $x$ et $y$.
+\begin{itemize}[itemsep=0pt]
+\item Si $(a,b)$ est un point de $f$, alors $(b,a)$ est un point de $f^{-1}$.
+\item Le graphique de $f^{-1}$ est la réflexion de celui de $f$ par rapport à la droite $y=x$.
+\item Le domaine de $f$ est l'image de $f^{-1}$, et vice versa.
+\end{itemize}
+\textbf{Trouver l'équation :} remplacer $f(x)$ par $y$, échanger $x$ et $y$, isoler $y$.\par
+\textbf{Attention :} $f^{-1}(x)\ne\dfrac1{f(x)}$. La réciproque d'une fonction n'est pas toujours une fonction (ex. : $y=x^2$).
+\end{aretenir}
+\begin{exemple}[À partir de couples]
+$f=\{(1,3),(2,5),(4,9)\}$. Trouve $f^{-1}$. Est-ce une fonction ?\rep{20pt}{$f^{-1}=\{(3,1),(5,2),(9,4)\}$ ; oui.}
+\end{exemple}
+\begin{exemple}[Trouver l'équation]
+a) $f(x)=2x+6$ \qquad b) $g(x)=\frac{x-1}4$ \qquad c) $h(x)=x^2-3$
+\rep{50pt}{a) $x=2y+6$ ; $f^{-1}(x)=\frac{x-6}2$ \quad b) $x=\frac{y-1}4$ ; $g^{-1}(x)=4x+1$\par c) $x=y^2-3$ ; $y=\pm\sqrt{x+3}$ : ce n'est pas une fonction (deux valeurs de $y$ pour un $x$).}
+\end{exemple}
+\begin{exemple}[Graphique]
+Trace $f(x)=2x+6$, la droite $y=x$ et $f^{-1}$.\grilledix[]{\droite{2*x+6}\addplot[black,dashed,thick,domain=-10:10]{x};\droite[reponse!60!black]{(x-6)/2}}
+\end{exemple}
+\end{document}

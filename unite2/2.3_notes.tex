@@ -1,0 +1,22 @@
+\documentclass{mmebernatchez}
+\lecon{2.3}\titrelecon{Les translations verticales et horizontales}\typedoc{Notes de cours}\credit{Mme Delarosbil}
+\begin{document}
+
+
+\begin{aretenir}
+À partir de $y=x^2$ (sommet $(0,0)$) :
+\begin{itemize}[itemsep=1pt]
+\item $y=x^2+k$ : \textbf{translation verticale} de $k$ unités (vers le haut si $k>0$, vers le bas si $k<0$).
+\item $y=(x-h)^2$ : \textbf{translation horizontale} de $h$ unités (vers la droite si $h>0$, vers la gauche si $h<0$). Attention : $y=(x+3)^2$ se déplace vers la \textbf{gauche}.
+\item $y=(x-h)^2+k$ : le sommet est $(h,k)$ ; l'axe de symétrie est $x=h$.
+\end{itemize}
+\end{aretenir}
+\begin{exemple}[Décrire et tracer]
+Décris la transformation, puis trace avec une table de valeurs. \quad a) $y=x^2+3$ \quad b) $y=(x-4)^2$ \quad c) $y=(x+2)^2-5$
+\grilledix[]{\addplot[black,line width=1.2pt,dashed,domain=-3.2:3.2,samples=100]{x^2};\addplot[reponse,line width=1.2pt,domain=-3.6:3.6,samples=100]{x^2+3};\addplot[reponse!70!black,line width=1.2pt,domain=0.8:7.2,samples=100]{(x-4)^2};\addplot[reponse!45!black,line width=1.2pt,domain=-5.9:1.9,samples=100]{(x+2)^2-5};}\rep{30pt}{a) 3 vers le haut ; sommet $(0,3)$ \quad b) 4 vers la droite ; sommet $(4,0)$ \quad c) 2 vers la gauche et 5 vers le bas ; sommet $(-2,-5)$}
+\end{exemple}
+\begin{exemple}[Écrire l'équation]
+La parabole $y=x^2$ subit une translation de 6 unités vers la droite et de 1 unité vers le haut. Écris l'équation et donne le domaine et l'image.
+\rep{25pt}{$y=(x-6)^2+1$ ; $D=\{x\in\mathbb R\}$ ; $I=\{y\in\mathbb R\mid y\ge1\}$}
+\end{exemple}
+\end{document}

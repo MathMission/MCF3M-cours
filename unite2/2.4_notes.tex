@@ -1,0 +1,19 @@
+\documentclass{mmebernatchez}
+\lecon{2.4}\titrelecon{Les réflexions}\typedoc{Notes de cours}\credit{Mme Delarosbil}
+\begin{document}
+
+
+\begin{aretenir}
+$y=-x^2$ est la \textbf{réflexion} de $y=x^2$ par rapport à l'\textbf{axe des $x$} : chaque valeur de $y$ change de signe. La parabole est ouverte vers le bas et le sommet devient un maximum.\par
+Pour $y=-(x-h)^2+k$, le sommet est encore $(h,k)$, mais l'image est $\{y\in\mathbb R\mid y\le k\}$.\par
+(La réflexion de $y=x^2$ par rapport à l'axe des $y$ donne la même parabole, car elle est symétrique par rapport à cet axe.)
+\end{aretenir}
+\begin{exemple}[Tracer une réflexion]
+\par\medskip\noindent\begin{minipage}[t]{0.35\linewidth}\vspace{0pt}\renewcommand{\arraystretch}{1.15}\begin{tabular}{|c|c|c|}\hline\rowcolor{papier}$x$ & $x^2$ & $-x^2$\\\hline-3&9&\rouge{-9}\\\hline-2&4&\rouge{-4}\\\hline-1&1&\rouge{-1}\\\hline0&0&\rouge{0}\\\hline1&1&\rouge{-1}\\\hline2&4&\rouge{-4}\\\hline3&9&\rouge{-9}\\\hline\end{tabular}\end{minipage}\hfill\begin{minipage}[t]{0.62\linewidth}\vspace{0pt}\grilledix[]{\addplot[black,line width=1.2pt,dashed,domain=-3.2:3.2,samples=100]{x^2};\addplot[reponse,line width=1.2pt,domain=-3.2:3.2,samples=100]{-x^2};}\end{minipage}\par\medskip
+
+\end{exemple}
+\begin{exemple}[Réflexion et translations]
+Décris les transformations et donne le sommet, le domaine et l'image. \quad a) $y=-x^2+6$ \quad b) $y=-(x+3)^2-2$
+\rep{40pt}{a) réflexion par rapport à l'axe des $x$, 6 vers le haut ; sommet $(0,6)$ ; $I=\{y\mid y\le6\}$\par b) réflexion, 3 vers la gauche, 2 vers le bas ; sommet $(-3,-2)$ ; $I=\{y\mid y\le-2\}$ ; $D=\{x\in\mathbb R\}$}
+\end{exemple}
+\end{document}
