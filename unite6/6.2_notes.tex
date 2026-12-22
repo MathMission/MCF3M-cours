@@ -1,0 +1,17 @@
+\documentclass{mmebernatchez}
+\lecon{6.2}\titrelecon{Représentation graphique des fonctions sinus et cosinus}\typedoc{Notes de cours}\credit{Mme Delarosbil}
+\begin{document}
+
+
+\begin{aretenir}
+On représente $y=\sin x$ et $y=\cos x$ à l'aide d'une table de valeurs, avec $x$ en degrés.
+\begin{center}\renewcommand{\arraystretch}{1.25}\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\hline\rowcolor{papier}$x$ & $0^\circ$ & $45^\circ$ & $90^\circ$ & $135^\circ$ & $180^\circ$ & $225^\circ$ & $270^\circ$ & $315^\circ$ & $360^\circ$\\\hline
+$\sin x$ & \rouge{0} & \rouge{0,71} & \rouge{1} & \rouge{0,71} & \rouge{0} & \rouge{$-0{,}71$} & \rouge{$-1$} & \rouge{$-0{,}71$} & \rouge{0}\\\hline
+$\cos x$ & \rouge{1} & \rouge{0,71} & \rouge{0} & \rouge{$-0{,}71$} & \rouge{$-1$} & \rouge{$-0{,}71$} & \rouge{0} & \rouge{0,71} & \rouge{1}\\\hline\end{tabular}\end{center}
+\end{aretenir}
+\grillegraphe{scale only axis,width=11cm,height=4.2cm,xmin=0,xmax=720,ymin=-1.5,ymax=1.5,xtick distance=90,minor x tick num=1,ytick distance=0.5,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=0:720,samples=181]{sin(x)};\addplot[reponse!55!black,line width=1.2pt,domain=0:720,samples=181]{cos(x)};}
+\begin{aretenir}[Propriétés de $y=\sin x$ et $y=\cos x$]
+Période : $360^\circ$ ; amplitude : 1 ; axe d'équilibre : $y=0$ ; domaine : $\{x\in\mathbb R\}$ ; image : $\{y\mid-1\le y\le1\}$.\par
+$\sin x$ : max en $90^\circ$, min en $270^\circ$, zéros en $0^\circ$, $180^\circ$, $360^\circ$. \ $\cos x$ : max en $0^\circ$ et $360^\circ$, min en $180^\circ$. Le graphique de $\cos x$ est celui de $\sin x$ décalé de $90^\circ$ vers la gauche.
+\end{aretenir}
+\end{document}

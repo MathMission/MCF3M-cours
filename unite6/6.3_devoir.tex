@@ -1,0 +1,11 @@
+\documentclass{mmebernatchez}
+\lecon{6.3}\titrelecon{Les transformations des graphiques sinus et cosinus}\typedoc{Devoir}\credit{Mme Delarosbil}
+\begin{document}
+
+\begin{question}Donne l'amplitude, indique s'il y a une réflexion et donne l'image.\par a) $y=4\sin x$ \quad b) $y=-\cos x$ \quad c) $y=0{,}5\sin x$ \quad d) $y=-3\cos x$\rep{30pt}{a) 4 ; non ; $-4\le y\le4$ \quad b) 1 ; oui ; $-1\le y\le1$ \quad c) 0,5 ; non ; $-0{,}5\le y\le0{,}5$ \quad d) 3 ; oui ; $-3\le y\le3$}\end{question}
+
+\begin{question}Trace $y=2\sin x$ et $y=-\frac12\sin x$ sur le même plan.\grillegraphe{scale only axis,width=11cm,height=4.2cm,xmin=0,xmax=720,ymin=-3,ymax=3,xtick distance=90,minor x tick num=1,ytick distance=1,ticklabel style={font=\tiny}}{\addplot[black,dashed,thick,domain=0:720,samples=181]{sin(x)};\addplot[reponse,line width=1.2pt,domain=0:720,samples=181]{2*sin(x)};\addplot[reponse!55!black,line width=1.2pt,domain=0:720,samples=181]{-0.5*sin(x)};}\end{question}
+
+\begin{question}Écris l'équation d'une fonction sinus de période $360^\circ$, d'amplitude 5, qui a subi une réflexion par rapport à l'axe des $x$.\rep{15pt}{$y=-5\sin x$}\end{question}
+
+\end{document}

@@ -1,0 +1,9 @@
+\documentclass{mmebernatchez}
+\lecon{6.4}\titrelecon{Les translations des fonctions sinus et cosinus}\typedoc{Devoir}\credit{Mme Delarosbil}
+\begin{document}
+
+\begin{question}Décris la transformation et donne l'axe d'équilibre et l'image.\par a) $y=\sin x-3$ \quad b) $y=\cos(x+45^\circ)$ \quad c) $y=\sin(x-60^\circ)+1$ \quad d) $y=\cos x+4$\rep{35pt}{a) 3 vers le bas ; $y=-3$ ; $-4\le y\le-2$ \quad b) $45^\circ$ vers la gauche ; $y=0$ ; $-1\le y\le1$ \quad c) $60^\circ$ vers la droite, 1 vers le haut ; $y=1$ ; $0\le y\le2$ \quad d) 4 vers le haut ; $y=4$ ; $3\le y\le5$}\end{question}
+
+\begin{question}Trace $y=\cos x-1$ et $y=\sin(x+90^\circ)$. Que remarques-tu au sujet de $y=\sin(x+90^\circ)$ ?\grillegraphe{scale only axis,width=11cm,height=4.2cm,xmin=0,xmax=720,ymin=-2.5,ymax=1.5,xtick distance=90,minor x tick num=1,ytick distance=1,ticklabel style={font=\tiny}}{\addplot[black,dashed,thick,domain=0:720,samples=181]{cos(x)};\addplot[reponse,line width=1.2pt,domain=0:720,samples=181]{cos(x)-1};\addplot[reponse!55!black,line width=1.2pt,domain=0:720,samples=181]{sin(x+90)};}\rep{15pt}{$\sin(x+90^\circ)=\cos x$ : les graphiques coïncident.}\end{question}
+
+\end{document}

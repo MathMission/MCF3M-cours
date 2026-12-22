@@ -1,0 +1,18 @@
+\documentclass{mmebernatchez}
+\lecon{6.3}\titrelecon{Les transformations des graphiques sinus et cosinus}\typedoc{Notes de cours}\credit{Mme Delarosbil}
+\begin{document}
+
+
+\begin{aretenir}
+Dans $y=a\sin x$ (ou $y=a\cos x$) :
+\begin{itemize}[itemsep=0pt]
+\item $|a|$ est l'\textbf{amplitude} : élongation verticale de facteur $|a|$ ;
+\item si $a<0$, il y a une \textbf{réflexion} par rapport à l'axe des $x$.
+\end{itemize}
+La période ($360^\circ$) et l'axe d'équilibre ($y=0$) ne changent pas.
+\end{aretenir}
+\begin{exemple}[Tracer]
+Trace $y=3\sin x$ et $y=-2\cos x$ de $0^\circ$ à $720^\circ$. Donne l'amplitude et l'image de chacune.
+\grillegraphe{scale only axis,width=11cm,height=4.2cm,xmin=0,xmax=720,ymin=-3.5,ymax=3.5,xtick distance=90,minor x tick num=1,ytick distance=1,ticklabel style={font=\tiny}}{\addplot[black,dashed,thick,domain=0:720,samples=181]{sin(x)};\addplot[reponse,line width=1.2pt,domain=0:720,samples=181]{3*sin(x)};\addplot[reponse!55!black,line width=1.2pt,domain=0:720,samples=181]{-2*cos(x)};}\rep{20pt}{$y=3\sin x$ : amplitude 3, image $-3\le y\le3$ \quad $y=-2\cos x$ : amplitude 2, réflexion, image $-2\le y\le2$}
+\end{exemple}
+\end{document}

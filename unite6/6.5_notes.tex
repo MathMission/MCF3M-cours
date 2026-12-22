@@ -1,0 +1,18 @@
+\documentclass{mmebernatchez}
+\lecon{6.5}\titrelecon{Les combinaisons de transformations}\typedoc{Notes de cours}\credit{Mme Delarosbil}
+\begin{document}
+
+
+\begin{aretenir}
+$y=a\sin(x-d)+c$ \ (ou avec $\cos$) : amplitude $|a|$ (réflexion si $a<0$) ; déphasage $d$ ; axe d'équilibre $y=c$ ; max $=c+|a|$ ; min $=c-|a|$ ; période $360^\circ$.\par
+On trace d'abord l'axe d'équilibre, puis on place les points clés (max, min, points sur l'axe) d'un cycle.
+\end{aretenir}
+\begin{exemple}[Tracer]
+Trace $y=2\sin(x-30^\circ)+1$ et donne ses propriétés.
+\grillegraphe{scale only axis,width=11cm,height=4.2cm,xmin=0,xmax=720,ymin=-1.5,ymax=3.5,xtick distance=90,minor x tick num=1,ytick distance=1,ticklabel style={font=\tiny}}{\addplot[black,dashed,thick,domain=0:720,samples=181]{sin(x)};\addplot[gray,dashed,domain=0:720]{1};\addplot[reponse,line width=1.2pt,domain=0:720,samples=181]{2*sin(x-30)+1};}\rep{25pt}{Amplitude 2 ; $30^\circ$ vers la droite ; axe $y=1$ ; max 3 (en $120^\circ$) ; min $-1$ (en $300^\circ$) ; image $-1\le y\le3$}
+\end{exemple}
+\begin{exemple}[Trouver l'équation]
+Une fonction sinusoïdale a un max de 8, un min de 2 et une période de $360^\circ$ ; elle passe par l'axe d'équilibre en montant à $x=0^\circ$. Écris son équation.
+\rep{20pt}{axe $y=5$ ; amplitude 3 : \ $y=3\sin x+5$}
+\end{exemple}
+\end{document}

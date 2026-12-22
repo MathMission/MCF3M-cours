@@ -1,0 +1,25 @@
+\documentclass{mmebernatchez}
+\lecon{6.1}\titrelecon{Introduction aux fonctions sinusoïdales}\typedoc{Notes de cours}\credit{Mme Delarosbil}
+\begin{document}
+
+
+\begin{aretenir}
+Une fonction \textbf{périodique} répète un même motif à intervalles réguliers (marées, grande roue, battements du cœur).
+\begin{itemize}[itemsep=1pt]
+\item \textbf{Cycle :} une partie du graphique qui se répète.
+\item \textbf{Période :} la longueur horizontale d'un cycle.
+\item \textbf{Axe d'équilibre :} la droite horizontale au milieu : $y=\frac{\max+\min}2$.
+\item \textbf{Amplitude :} la distance verticale entre l'axe d'équilibre et un maximum : $\frac{\max-\min}2$.
+\end{itemize}
+Une fonction \textbf{sinusoïdale} est une fonction périodique en forme de vague régulière.
+\end{aretenir}
+\begin{exemple}[Une grande roue]
+\begin{center}\begin{tikzpicture}\begin{axis}[mmeb,scale only axis,width=11cm,height=3.6cm,xmin=0,xmax=720,ymin=0,ymax=21,xtick distance=90,minor x tick num=1,ytick distance=3,ticklabel style={font=\tiny}]\addplot[black,line width=1.2pt,domain=0:720,samples=181]{11+9*sin(x-90)};\end{axis}\end{tikzpicture}\end{center}
+Le graphique donne la hauteur (m) d'une nacelle selon l'angle de rotation ($^\circ$). Trouve la période, l'axe d'équilibre, l'amplitude, le maximum et le minimum.
+\rep{25pt}{Période : $360^\circ$ ; max 20 m ; min 2 m ; axe : $y=11$ ; amplitude : 9 m}
+\end{exemple}
+\begin{exemple}[Périodique ou non ?]
+a) la hauteur d'une marée au fil des jours \quad b) la taille d'une personne selon son âge \quad c) la position d'un balancier d'horloge
+\rep{20pt}{a) périodique \quad b) non \quad c) périodique}
+\end{exemple}
+\end{document}
