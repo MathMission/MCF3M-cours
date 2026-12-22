@@ -1,0 +1,30 @@
+\documentclass{mmebernatchez}
+\lecon{4.1}\titrelecon{Les caractéristiques des fonctions exponentielles}\typedoc{Notes de cours}\credit{Mme Delarosbil}
+\begin{document}
+
+
+\begin{aretenir}
+Une \textbf{fonction exponentielle} s'écrit $y=a(b)^x$, où $b>0$ et $b\ne1$.
+\begin{itemize}[itemsep=1pt]
+\item Si $b>1$ : \textbf{croissance} exponentielle. Si $0<b<1$ : \textbf{décroissance} exponentielle.
+\item L'ordonnée à l'origine est $a$ (car $b^0=1$).
+\item L'\textbf{asymptote horizontale} est l'axe des $x$ ($y=0$) : le graphique s'en approche sans jamais la toucher.
+\item Domaine : $\{x\in\mathbb R\}$ ; image (si $a>0$) : $\{y\in\mathbb R\mid y>0\}$.
+\end{itemize}
+Dans une table de valeurs (pas constant en $x$), une fonction exponentielle a des \textbf{rapports constants} : chaque valeur de $y$ est multipliée par $b$.
+\end{aretenir}
+\begin{exemple}[Comparer]
+\par\medskip\noindent\begin{minipage}[t]{0.35\linewidth}\vspace{0pt}\renewcommand{\arraystretch}{1.15}\begin{tabular}{|c|c|c|}\hline\rowcolor{papier}$x$ & $2^x$ & $\left(\frac12\right)^x$\\\hline-3&\rouge{0{,}125}&\rouge{8}\\\hline-2&\rouge{0{,}25}&\rouge{4}\\\hline-1&\rouge{0{,}5}&\rouge{2}\\\hline0&\rouge{1}&\rouge{1}\\\hline1&\rouge{2}&\rouge{0{,}5}\\\hline2&\rouge{4}&\rouge{0{,}25}\\\hline3&\rouge{8}&\rouge{0{,}125}\\\hline\end{tabular}\end{minipage}\hfill\begin{minipage}[t]{0.62\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=5cm,height=5cm,xmin=-4,xmax=4,ymin=-2,ymax=10,xtick distance=1,ytick distance=2,minor y tick num=1,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=-4:3.3,samples=80]{2^x};\addplot[reponse!60!black,line width=1.2pt,domain=-3.3:4,samples=80]{0.5^x};}\end{minipage}\par\medskip
+
+\rep{30pt}{$y=2^x$ : croissance ; $y=\left(\frac12\right)^x$ : décroissance. Les deux passent par $(0,1)$ et ont l'asymptote $y=0$.}
+\end{exemple}
+\begin{exemple}[Linéaire, quadratique ou exponentielle ?]
+Utilise les différences et les rapports.\par
+a) $x$ : 0, 1, 2, 3 ; $y$ : 3, 6, 12, 24 \quad b) $x$ : 0, 1, 2, 3 ; $y$ : 3, 6, 9, 12 \quad c) $x$ : 0, 1, 2, 3 ; $y$ : 1, 2, 5, 10
+\rep{30pt}{a) rapports constants (2) : exponentielle \quad b) premières différences constantes : linéaire \quad c) secondes différences constantes (2) : quadratique}
+\end{exemple}
+\begin{exemple}[Les caractéristiques]
+Pour $y=5(3)^x$ et $y=200(0{,}8)^x$ : croissance ou décroissance ? ordonnée à l'origine ? asymptote ?
+\rep{25pt}{$5(3)^x$ : croissance, ordonnée 5, asymptote $y=0$ \quad $200(0{,}8)^x$ : décroissance, ordonnée 200, asymptote $y=0$}
+\end{exemple}
+\end{document}

@@ -1,0 +1,44 @@
+\documentclass{mmebernatchez}
+\lecon{5.1}\titrelecon{Les rapports trigonométriques}\typedoc{Notes de cours}\credit{Mme Delarosbil}
+\begin{document}
+
+
+\begin{aretenir}
+\par\medskip\noindent\begin{minipage}[t]{0.40\linewidth}\vspace{0pt}\begin{center}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3.6,0)--(3.6,2.25)--cycle;
+\node[font=\scriptsize] at (0.52,0.16) {$\theta$};
+\node[font=\scriptsize] at (3.89,1.21) {opposé};
+\node[font=\scriptsize] at (1.55,1.28) {hypoténuse};
+\node[font=\scriptsize] at (1.61,-0.23) {adjacent};
+\draw (3.6,0.2)--(3.4,0.2)--(3.4,0);
+\end{tikzpicture}\end{center}\end{minipage}\hfill\begin{minipage}[t]{0.57\linewidth}\vspace{0pt}Dans un triangle rectangle, par rapport à l'angle $\theta$ :
+\[\sin\theta=\frac{\text{opp.}}{\text{hyp.}}\quad\cos\theta=\frac{\text{adj.}}{\text{hyp.}}\quad\tan\theta=\frac{\text{opp.}}{\text{adj.}}\]
+Moyen mnémotechnique : \textbf{SOH CAH TOA}. Règle la calculatrice en \textbf{degrés}.\end{minipage}\par\medskip
+
+\end{aretenir}
+\begin{exemple}[Écrire les rapports]
+Un triangle rectangle a des côtés de 8, 15 et 17. Pour l'angle $A$ opposé au côté 8, écris $\sin A$, $\cos A$ et $\tan A$, puis trouve $A$.
+\rep{25pt}{$\sin A=\frac8{17}$ ; $\cos A=\frac{15}{17}$ ; $\tan A=\frac8{15}$ ; $A=\tan^{-1}\frac8{15}\approx28{,}1^\circ$}
+\end{exemple}
+\begin{exemple}[Trouver un côté]
+\begin{minipage}[t]{0.480\linewidth}\vspace{0pt}a) \par \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2.8,0)--(2.8,1.96)--cycle;
+\node[font=\scriptsize] at (0.52,0.18) {35°};
+\node[font=\scriptsize] at (3.08,1.08) {$x$};
+\node[font=\scriptsize] at (1.15,1.15) {12};
+\draw (2.8,0.2)--(2.6,0.2)--(2.6,0);
+\end{tikzpicture}\rep{25pt}{$x=12\sin35^\circ\approx6{,}88$}\end{minipage}\hfill\begin{minipage}[t]{0.480\linewidth}\vspace{0pt}b) \par \begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(2.08,0)--(2.08,2.66)--cycle;
+\node[font=\scriptsize] at (0.46,0.3) {52°};
+\node[font=\scriptsize] at (2.33,1.49) {$x$};
+\node[font=\scriptsize] at (0.93,-0.28) {9};
+\draw (2.08,0.2)--(1.88,0.2)--(1.88,0);
+\end{tikzpicture}\rep{25pt}{$x=9\tan52^\circ\approx11{,}52$}\end{minipage}\par\medskip
+\par
+
+\end{exemple}
+\begin{exemple}[Les angles d'élévation et de dépression]
+D'un point au sol à 40~m d'un édifice, l'angle d'élévation du sommet est de $58^\circ$. Quelle est la hauteur de l'édifice ?
+\rep{20pt}{$h=40\tan58^\circ\approx64$ m}
+\end{exemple}
+\end{document}
